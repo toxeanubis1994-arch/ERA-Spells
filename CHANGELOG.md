@@ -1,5 +1,10 @@
 # ERA Spells — release history
 
+## 0.9.2
+
+- Restores Survey, Mobility and Reinforcements with the expanded spell catalog. Supports the verified Advanced Classes Mod 1.11 placeholder.
+- This version makes the adventure spell fix available through Update in Mod Browser. Restart the game after updating. Existing saves can be used.
+
 ## 0.9.1
 
 - Restored Survey, Mobility and Reinforcements when Storm is in the spell catalog.
