@@ -1,25 +1,25 @@
 {
-  "version": "0.9.0",
-  "status": "ERA Spells 0.9.0 Storm and Deep Freeze visuals",
+  "version": "0.9.1",
+  "status": "ERA Spells 0.9.1 Storm balance",
   "files": {
     ".gitattributes": {
       "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
       "bytes": 9
     },
     "CHANGELOG.md": {
-      "sha256": "21a6c9202d187e515c456dd7c347df59f76dc99f6316c85954a46aff81220204",
-      "bytes": 9242,
-      "source": "ERA Spells 0.9.0"
+      "sha256": "c55ca26c15fe127bb62b5b665c4396b275e0ed10d58eb6a651d0e22b33c7af17",
+      "bytes": 9595,
+      "source": "ERA Spells 0.9.1"
     },
     "CHANGELOG.ru.md": {
-      "sha256": "2801eb92176437daad38c2e4c8784751b3707798255a384c59a87276301e7ffd",
-      "bytes": 16005,
-      "source": "ERA Spells 0.9.0"
+      "sha256": "f33b32adc6acd31251004894ae18dbcd85a01a846c5e04b07c4aba0643284315",
+      "bytes": 16714,
+      "source": "ERA Spells 0.9.1"
     },
     "COMPATIBILITY.json": {
-      "sha256": "13703a07f3d97473b29d2084b61b55c39c3636b8e5b6bc1cd76ae8618fc6e6b5",
-      "bytes": 3480,
-      "source": "ERA Spells 0.9.0"
+      "sha256": "eacd2115e9146f0bdbfe3e5549b2077fce5da29ae2e296fcdd59e22b19e80764",
+      "bytes": 3627,
+      "source": "ERA Spells 0.9.1"
     },
     "Data/Defs/invis.def/0_0.png": {
       "sha256": "9000b3a07d4dc036034b73b91c0873a1845e56bbaada09312823d67db0cdd3b8",
@@ -1086,9 +1086,9 @@
       "source": "ERA Spells 0.8.1"
     },
     "EraPlugins/ToxeosBlizzard.era": {
-      "sha256": "7c536911360dc98bc8ef6aedafcf9a6e5e929aba4b5c9dab0be6ba2569d98423",
-      "bytes": 323072,
-      "source": "ERA Spells 0.9.0"
+      "sha256": "fe0004afc503604f3522bd86ed0a97273d2e8fcef96eda927e32a42392a3b353",
+      "bytes": 323584,
+      "source": "ERA Spells 0.9.1"
     },
     "Lang/ru/toxeos_native.json": {
       "sha256": "42379bfd55fb33ab017ea1186f57388aefc094612092983c34adecc868a29d0f",
@@ -1101,14 +1101,14 @@
       "source": "ERA Spells 0.7.6 Reinforcements integration"
     },
     "README.md": {
-      "sha256": "0d00e50d7efc0ad0fac0a3af5b0848fb97921a7b19240be4fe73bf610c06024f",
-      "bytes": 7864,
-      "source": "ERA Spells 0.9.0"
+      "sha256": "04d83a3e315fa7e07f326204c8b8afaa910751d5effff2b8fd7ec9b3ebf96c92",
+      "bytes": 7754,
+      "source": "ERA Spells 0.9.1"
     },
     "README.ru.md": {
-      "sha256": "409a220b422622c3e94e8dcde5cdf273c28703c224da5e263a43602ccc061abb",
-      "bytes": 13401,
-      "source": "ERA Spells 0.9.0"
+      "sha256": "19a98c8c179fab72bec5d09ef3f18a1c05a1e3c8774ef84ba947968ef9268e59",
+      "bytes": 13213,
+      "source": "ERA Spells 0.9.1"
     },
     "Screens/1.png": {
       "sha256": "e96939b784d17d35dd3b120324a3b0f0652df1476c219a317e84a430ca351196",
@@ -1168,19 +1168,19 @@
       "bytes": 310005
     },
     "mod.json": {
-      "sha256": "a091c3f9b85536d771b200ab438d1b63394426bbcda4a1661d0a770c5e8f3c24",
+      "sha256": "5bab5e40a3277dc71eb7afad3bff246d6c544dc5da253e92ef87b8e610249648",
       "bytes": 681,
-      "source": "ERA Spells 0.9.0"
+      "source": "ERA Spells 0.9.1"
     },
     "readme.txt": {
-      "sha256": "0d00e50d7efc0ad0fac0a3af5b0848fb97921a7b19240be4fe73bf610c06024f",
-      "bytes": 7864,
-      "source": "ERA Spells 0.9.0"
+      "sha256": "04d83a3e315fa7e07f326204c8b8afaa910751d5effff2b8fd7ec9b3ebf96c92",
+      "bytes": 7754,
+      "source": "ERA Spells 0.9.1"
     },
     "readmeru.txt": {
-      "sha256": "409a220b422622c3e94e8dcde5cdf273c28703c224da5e263a43602ccc061abb",
-      "bytes": 13401,
-      "source": "ERA Spells 0.9.0"
+      "sha256": "19a98c8c179fab72bec5d09ef3f18a1c05a1e3c8774ef84ba947968ef9268e59",
+      "bytes": 13213,
+      "source": "ERA Spells 0.9.1"
     },
     "Data/Defs/twcrport.def/0_124.png": {
       "sha256": "29b19a96693b30c8151736f78b9ee16e64d05c5115d51f54700bbda48d929b11",
@@ -1298,9 +1298,9 @@
       "source": "ERA Spells 0.9.0"
     },
     "Lang/tox_storm.json": {
-      "sha256": "0c64c87d95db4c9f2cb3f2c3270ce6d8ffcfa3dea83bc415aebacb441ec1bd98",
-      "bytes": 627,
-      "source": "ERA Spells 0.9.0"
+      "sha256": "442b79a2ad0119b50d768c3b51faf8d8808afdaadaa4d7c29e7b678113af83a6",
+      "bytes": 605,
+      "source": "ERA Spells 0.9.1"
     },
     "Data/Defs/spellbon.def/0_105.png": {
       "sha256": "9d5ed93202621ac3dee2ed21dbb83cb533230f50948acb5e5fb9beb463558cda",
@@ -1313,9 +1313,9 @@
       "source": "ERA Spells 0.9.0"
     },
     "Lang/ru/tox_storm.json": {
-      "sha256": "000c86a4f52b959f056a96895651d192025586e0edbd41a8c3a0a46a4f1a542b",
-      "bytes": 1020,
-      "source": "ERA Spells 0.9.0"
+      "sha256": "633e246b4b7b1e86e95e6852f8482de563aa320a38a0e6655006c70c6b5e9d22",
+      "bytes": 1004,
+      "source": "ERA Spells 0.9.1"
     },
     "Data/pcx/TxStB105.png": {
       "sha256": "5576aa33ba56f363de960381a60d0c0a600dd2dda1f58c5dd8e20f6850e84ca0",

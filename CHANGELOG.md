@@ -1,8 +1,14 @@
 # ERA Spells — release history
 
+## 0.9.1
+
+- Storm creates a vortex on one empty hex with no or Basic Air Magic, two with Advanced and three with Expert.
+- Damage per hex is 11 × Spell Power + 11 without Air Magic, or 12 × Spell Power plus 12, 24 or 60 at Basic, Advanced or Expert. Air Magic defenses apply.
+- Storm costs 10 mana without Air Magic and 8 mana at each Air Magic mastery.
+
 ## 0.9.0
 
-- Added Storm, a level 2 Air spell. Its wind ribbons damage troops entering the affected hexes. It covers one hex with no mastery or Basic Air Magic, two with Advanced and three with Expert. The Basic damage bonus over Fire Wall increases from 5% to 10%.
+- Added Storm, a level 2 Air spell. Its vortices damage troops entering the affected hexes. It covers one hex with no mastery or Basic Air Magic, two with Advanced and three with Expert. The Basic damage bonus over Fire Wall increases from 5% to 10%.
 - Deep Freeze now tints the frozen stack dark blue and holds its idle pose until the effect ends.
 - Registered Storm in the Map Editor, random Mage Guild and Shrine generation, and GEM spell research.
 
