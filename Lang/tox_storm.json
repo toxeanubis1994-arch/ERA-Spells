@@ -1,0 +1,9 @@
+{
+  "ToxStorm": {
+    "Name": "Storm",
+    "Description0": "{Storm}\n\nCreates a storm on one empty hex for three rounds. Troops take damage when they enter the storm.\n",
+    "Description1": "{Basic Storm}\n\nCreates a storm on one empty hex for three rounds. Troops take damage when they enter the storm.\n",
+    "Description2": "{Advanced Storm}\n\nCreates a storm on two adjacent empty hexes for three rounds. Troops take damage when they enter the storm.\n",
+    "Description3": "{Expert Storm}\n\nCreates a storm on a triangle of three empty hexes for three rounds. Troops take damage when they enter the storm.\n"
+  }
+}

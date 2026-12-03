@@ -1,5 +1,11 @@
 # ERA Spells — release history
 
+## 0.9.0
+
+- Added Storm, a level 2 Air spell. Its wind ribbons damage troops entering the affected hexes. It covers one hex with no mastery or Basic Air Magic, two with Advanced and three with Expert. The Basic damage bonus over Fire Wall increases from 5% to 10%.
+- Deep Freeze now tints the frozen stack dark blue and holds its idle pose until the effect ends.
+- Registered Storm in the Map Editor, random Mage Guild and Shrine generation, and GEM spell research.
+
 ## 0.8.1
 
 - Fixed new spells missing from Mage Guild generation and GEM research after Reinforcements was added.

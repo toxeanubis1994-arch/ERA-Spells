@@ -2,16 +2,17 @@
 
 New combat magic for Heroes III ERA: damage spells, control, protective effects and summons. Standalone mod by Toxeos, with English and Russian support and Map Editor integration.
 
-## Latest release — 0.8.1
+## Latest release — 0.9.0
 
-- Fixed new spells missing from Mage Guild generation and GEM research after Reinforcements was added.
-- Moved the Reinforcements selection hint inside the bottom status bar.
+- Added Storm, a level 2 Air spell. Its wind ribbons damage troops entering the affected hexes. It covers one hex with no mastery or Basic Air Magic, two with Advanced and three with Expert. The Basic damage bonus over Fire Wall increases from 5% to 10%.
+- Deep Freeze now tints the frozen stack dark blue and holds its idle pose until the effect ends.
+- Registered Storm in the Map Editor, random Mage Guild and Shrine generation, and GEM spell research.
 
 To check generation, fully restart the game and start a new map: guilds and GEM research lists already stored in saves are not rebuilt.
 
 **Reinforcements** is a level 3 Fire spell for the adventure map. It transfers troops from the nearest town you own. Basic Fire Magic or higher lets you choose any town you own. Each hero can cast it once per day for 20 / 18 / 16 / 14 mana.
 
-Reinforcements debuted in [0.7.6](https://github.com/toxeanubis1994-arch/ERA-Spells/releases/tag/v0.7.6) and is included in 0.8.1.
+Reinforcements debuted in [0.7.6](https://github.com/toxeanubis1994-arch/ERA-Spells/releases/tag/v0.7.6) and is included in 0.9.0.
 
 ## Compatibility
 
@@ -21,6 +22,8 @@ Reinforcements debuted in [0.7.6](https://github.com/toxeanubis1994-arch/ERA-Spe
 - Requires **ERA/WoG and ERA Erm Framework**. Do not combine with story Toxeos or another mod replacing the same spell tables.
 
 ## Spells
+
+- **Storm** — level 2 Air combat spell. Covers 1/1/2/3 empty hexes for three rounds, depending on Air Magic mastery. Deals damage to troops as they enter the area.
 
 - **Blizzard** — Damages the target and stacks on adjacent hexes, reducing Speed by 2. The slow lasts 2/4/6 rounds according to mastery; Speed cannot fall below 2.
 
