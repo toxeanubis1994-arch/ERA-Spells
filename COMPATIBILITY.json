@@ -147,5 +147,17 @@
   "deep_freeze_visual": {
     "dark_blue": true,
     "frozen_idle_pose": true
+  },
+  "adventure_startup": {
+    "tested_core_spell_count": 106,
+    "supported_existing_counts": [
+      102,
+      104,
+      105,
+      106
+    ],
+    "acm_placeholder_sha256": "6c5c85fd0afc7a2a7b52cb87661b4ce786cb6d08254fa3ea7b79c33db863f5ce",
+    "existing_save_format": "unchanged",
+    "live_game_test": false
   }
 }

@@ -4,6 +4,9 @@ New combat magic for Heroes III ERA: damage spells, control, protective effects 
 
 ## Latest release — 0.9.1
 
+- Restored Survey, Mobility and Reinforcements when Storm is in the spell catalog.
+- Adventure spells also start with the verified Advanced Classes Mod 1.11 placeholder. Restart the game to apply the fix. Existing saves can be used.
+
 - Storm creates a vortex on one empty hex with no or Basic Air Magic, two with Advanced and three with Expert.
 - Damage per hex is 11 × Spell Power + 11 without Air Magic, or 12 × Spell Power plus 12, 24 or 60 at Basic, Advanced or Expert. Air Magic defenses apply.
 - Storm costs 10 mana without Air Magic and 8 mana at each Air Magic mastery.

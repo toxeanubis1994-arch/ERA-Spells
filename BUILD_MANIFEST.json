@@ -1,25 +1,25 @@
 {
   "version": "0.9.1",
-  "status": "ERA Spells 0.9.1 Storm balance",
+  "status": "ERA Spells 0.9.1 with adventure startup fixes",
   "files": {
     ".gitattributes": {
       "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
       "bytes": 9
     },
     "CHANGELOG.md": {
-      "sha256": "c55ca26c15fe127bb62b5b665c4396b275e0ed10d58eb6a651d0e22b33c7af17",
-      "bytes": 9595,
-      "source": "ERA Spells 0.9.1"
+      "sha256": "19153a7855336bc902d78e9aae3e60d3258b50a105b2d27fc4232cfd27630795",
+      "bytes": 9829,
+      "source": "ERA Spells 0.9.1 adventure fix"
     },
     "CHANGELOG.ru.md": {
-      "sha256": "f33b32adc6acd31251004894ae18dbcd85a01a846c5e04b07c4aba0643284315",
-      "bytes": 16714,
-      "source": "ERA Spells 0.9.1"
+      "sha256": "22ab8ca569a35da6b162053584722ccd9289a99583641bf6b4f2c51320455568",
+      "bytes": 17152,
+      "source": "ERA Spells 0.9.1 adventure fix"
     },
     "COMPATIBILITY.json": {
-      "sha256": "eacd2115e9146f0bdbfe3e5549b2077fce5da29ae2e296fcdd59e22b19e80764",
-      "bytes": 3627,
-      "source": "ERA Spells 0.9.1"
+      "sha256": "f4151a8ab7c51e9a29b8bf075a92123a6615304c3f552b06a6fb647c2496c95e",
+      "bytes": 3945,
+      "source": "ERA Spells 0.9.1 adventure fix"
     },
     "Data/Defs/invis.def/0_0.png": {
       "sha256": "9000b3a07d4dc036034b73b91c0873a1845e56bbaada09312823d67db0cdd3b8",
@@ -1072,9 +1072,9 @@
       "source": "ERA Spells 0.9.0"
     },
     "EraPlugins/ToxAdventureSpells.era": {
-      "sha256": "8c0b2ec2b76bf33b985723496896890f7d588094cc60f5ed8bee02f6afb5ea3b",
-      "bytes": 774656,
-      "source": "ERA Spells 0.7.6 Reinforcements integration"
+      "sha256": "9c001babcd64cfb1f3106af9320d4cb8b02538aa0f6418c8de71882ae0958827",
+      "bytes": 775168,
+      "source": "ERA Spells 0.9.1 adventure fix"
     },
     "EraPlugins/ToxNativeSpells.era": {
       "sha256": "9f7467455f55b906bbd365ce0ad282bb9b5c9775f26e617df43564bb03e0e4da",
@@ -1101,14 +1101,14 @@
       "source": "ERA Spells 0.7.6 Reinforcements integration"
     },
     "README.md": {
-      "sha256": "04d83a3e315fa7e07f326204c8b8afaa910751d5effff2b8fd7ec9b3ebf96c92",
-      "bytes": 7754,
-      "source": "ERA Spells 0.9.1"
+      "sha256": "30c02e71ebb1c5f4a121ddaa5cac662dda5d4ecedcf708d7c451d71f4250e821",
+      "bytes": 7988,
+      "source": "ERA Spells 0.9.1 adventure fix"
     },
     "README.ru.md": {
-      "sha256": "19a98c8c179fab72bec5d09ef3f18a1c05a1e3c8774ef84ba947968ef9268e59",
-      "bytes": 13213,
-      "source": "ERA Spells 0.9.1"
+      "sha256": "1ffb9ce7d5b2569fff02fd11b2c6421d808f49c581b11bb8fff8a5bb49bd00ff",
+      "bytes": 13651,
+      "source": "ERA Spells 0.9.1 adventure fix"
     },
     "Screens/1.png": {
       "sha256": "e96939b784d17d35dd3b120324a3b0f0652df1476c219a317e84a430ca351196",
@@ -1173,14 +1173,14 @@
       "source": "ERA Spells 0.9.1"
     },
     "readme.txt": {
-      "sha256": "04d83a3e315fa7e07f326204c8b8afaa910751d5effff2b8fd7ec9b3ebf96c92",
-      "bytes": 7754,
-      "source": "ERA Spells 0.9.1"
+      "sha256": "30c02e71ebb1c5f4a121ddaa5cac662dda5d4ecedcf708d7c451d71f4250e821",
+      "bytes": 7988,
+      "source": "ERA Spells 0.9.1 adventure fix"
     },
     "readmeru.txt": {
-      "sha256": "19a98c8c179fab72bec5d09ef3f18a1c05a1e3c8774ef84ba947968ef9268e59",
-      "bytes": 13213,
-      "source": "ERA Spells 0.9.1"
+      "sha256": "1ffb9ce7d5b2569fff02fd11b2c6421d808f49c581b11bb8fff8a5bb49bd00ff",
+      "bytes": 13651,
+      "source": "ERA Spells 0.9.1 adventure fix"
     },
     "Data/Defs/twcrport.def/0_124.png": {
       "sha256": "29b19a96693b30c8151736f78b9ee16e64d05c5115d51f54700bbda48d929b11",
