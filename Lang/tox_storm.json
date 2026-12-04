@@ -1,9 +1,11 @@
 {
   "ToxStorm": {
     "Name": "Storm",
-    "Description0": "{Storm}\n\nCreates a vortex on one empty hex for three rounds. Troops take damage when they enter it.\n",
-    "Description1": "{Basic Storm}\n\nCreates a vortex on one empty hex for three rounds. Troops take damage when they enter it.\n",
-    "Description2": "{Advanced Storm}\n\nCreates vortices on two adjacent empty hexes for three rounds. Troops take damage when they enter one.\n",
-    "Description3": "{Expert Storm}\n\nCreates vortices on a triangle of three empty hexes for three rounds. Troops take damage when they enter one.\n"
+    "DamagePrefix": "Deals ",
+    "DamageSuffix": " damage.",
+    "Description0": "{Storm}\n\nCreates a vortex on one empty hex. Troops take damage when they enter it. Troops within the vortex cannot fly and deal 25% less ranged damage.\n\nLasts 3 rounds.\n",
+    "Description1": "{Basic Storm}\n\nCreates vortices on two adjacent empty hexes. Troops take damage when they enter one. Troops within the vortex cannot fly and deal 25% less ranged damage.\n\nLasts 3 rounds.\n",
+    "Description2": "{Advanced Storm}\n\nCreates vortices on a triangle of three empty hexes. Troops take damage when they enter one. Troops within the vortex cannot fly and deal 25% less ranged damage.\n\nLasts 3 rounds.\n",
+    "Description3": "{Expert Storm}\n\nCreates vortices on a rhombus of four empty hexes. Troops take damage when they enter one. Troops within the vortex cannot fly and deal 25% less ranged damage.\n\nLasts 3 rounds.\n"
   }
 }

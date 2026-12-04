@@ -1,5 +1,5 @@
 {
-  "version": "0.9.2",
+  "version": "0.9.3",
   "gameplay_scope": "Current author-maintained ERA Spells; author approved Survey miniature and supplied current spellbook screenshots",
   "automated": {
     "standalone_callback_checks": 45381,
@@ -119,16 +119,16 @@
     "level": 2,
     "hexes": [
       1,
-      1,
       2,
-      3
+      3,
+      4
     ],
     "duration_rounds": 3,
     "mana": [
-      10,
-      8,
-      8,
-      8
+      11,
+      9,
+      9,
+      9
     ],
     "spell_power_coefficient": [
       11,
@@ -142,7 +142,10 @@
       24,
       60
     ],
-    "entry_school": "Air"
+    "entry_school": "Air",
+    "ranged_damage_reduction_percent": 25,
+    "grounds_flying_stacks": true,
+    "entry_damage_percent": 95
   },
   "deep_freeze_visual": {
     "dark_blue": true,
