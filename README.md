@@ -2,11 +2,9 @@
 
 New combat magic for Heroes III ERA: damage spells, control, protective effects and summons. Standalone mod by Toxeos, with English and Russian support and Map Editor integration.
 
-## Latest release — 0.9.3
+## Latest release — 0.9.4
 
-- Added Storm, a level 2 Air spell. It creates 1/2/3/4 vortices by Air Magic mastery for three rounds. Troops take damage when they enter a vortex, lose flight while inside and deal 25% less ranged damage. Costs 11 mana without Air Magic and 9 with it.
-- Reworked Deep Freeze visuals. Frozen stacks turn dark blue and hold their idle pose until they thaw.
-- Fixed adventure spell compatibility with Advanced Classes Mod (ACM) 1.11.
+- Storm is now a level 3 Air spell, with a 2% chance on the third floor of Mage Guilds. It can also appear at level 3 Shrines.
 
 ## Compatibility
 
@@ -17,7 +15,7 @@ New combat magic for Heroes III ERA: damage spells, control, protective effects 
 
 ## Spells
 
-- **Storm** is a level 2 Air spell. It creates 1/2/3/4 vortices by Air Magic mastery for three rounds. Troops take damage when they enter a vortex, lose flight while inside and deal 25% less ranged damage. Costs 11 mana without Air Magic and 9 with it.
+- **Storm** is a level 3 Air spell. It creates 1/2/3/4 vortices by Air Magic mastery for three rounds. Troops take damage when they enter a vortex, lose flight while inside and deal 25% less ranged damage. Costs 11 mana without Air Magic and 9 with it.
 
 - **Blizzard** — Damages the target and stacks on adjacent hexes, reducing Speed by 2. The slow lasts 2/4/6 rounds according to mastery; Speed cannot fall below 2.
 

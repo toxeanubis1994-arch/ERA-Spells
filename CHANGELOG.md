@@ -1,5 +1,9 @@
 # ERA Spells — release history
 
+## 0.9.4
+
+- Storm is now a level 3 Air spell, with a 2% chance on the third floor of Mage Guilds. It can also appear at level 3 Shrines.
+
 ## 0.9.3
 
 - Added Storm, a level 2 Air spell. It creates 1/2/3/4 vortices by Air Magic mastery for three rounds. Troops take damage when they enter a vortex, lose flight while inside and deal 25% less ranged damage. Costs 11 mana without Air Magic and 9 with it.

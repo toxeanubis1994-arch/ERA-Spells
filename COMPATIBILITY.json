@@ -1,5 +1,5 @@
 {
-  "version": "0.9.3",
+  "version": "0.9.4",
   "gameplay_scope": "Current author-maintained ERA Spells; author approved Survey miniature and supplied current spellbook screenshots",
   "automated": {
     "standalone_callback_checks": 45381,
@@ -35,7 +35,7 @@
     "translation_keys": 129,
     "release_core_area_and_breath_checks": 21577,
     "generation_catalog_105": "Production TSV: 9 town types, 100 rolls per town, shrine ID 104, GEM count/chances",
-    "generation_catalog_106": "Production TSV, nine towns with 100 rolls per town, level-two shrine, GEM count/chances and map bans"
+    "generation_catalog_106": "Production TSV, nine town lotteries, level-three shrine, GEM count/chances and map bans"
   },
   "pending": [
     "New Vampire Lord life-drain presentation in game",
@@ -116,7 +116,7 @@
   "storm": {
     "id": 105,
     "school": "Air",
-    "level": 2,
+    "level": 3,
     "hexes": [
       1,
       2,
@@ -145,7 +145,8 @@
     "entry_school": "Air",
     "ranged_damage_reduction_percent": 25,
     "grounds_flying_stacks": true,
-    "entry_damage_percent": 95
+    "entry_damage_percent": 95,
+    "guild_percent": 2
   },
   "deep_freeze_visual": {
     "dark_blue": true,
