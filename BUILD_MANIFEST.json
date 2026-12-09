@@ -7,14 +7,14 @@
       "bytes": 9
     },
     "CHANGELOG.md": {
-      "sha256": "7bb8f879cb52b4901c56eeef2c0b5bc80987f3152c24272fe4f121ec18aa4af0",
-      "bytes": 10709,
-      "source": "ERA Spells 0.9.4"
+      "sha256": "686de23155d18b6da325a53e3dc17fad081677bb4c4cf32622590cdaad40fa88",
+      "bytes": 10897,
+      "source": "ERA Spells 0.9.4 Deep Freeze fix"
     },
     "CHANGELOG.ru.md": {
-      "sha256": "05477c2cc35792262baa1ca92e8e10576e7a2c52f28b9c4673bfe7a950099825",
-      "bytes": 18773,
-      "source": "ERA Spells 0.9.4"
+      "sha256": "4b8c50647d1617569e2d8ab6118b717a8535fe3381f1900aee1749c5901b7003",
+      "bytes": 19120,
+      "source": "ERA Spells 0.9.4 Deep Freeze fix"
     },
     "COMPATIBILITY.json": {
       "sha256": "ab3d296bf24c3496064b3f81a23d4b0393312a0710ca9eb725d035d9db501d0e",
@@ -1086,9 +1086,9 @@
       "source": "ERA Spells 0.8.1"
     },
     "EraPlugins/ToxeosBlizzard.era": {
-      "sha256": "0f3554a95f1baf404572faf1f4b62944329ee9af568abc2d428527779734d01d",
+      "sha256": "da79d26b7f23b3360ede615ddee53417188f9e78bc9e11243965770b08355d31",
       "bytes": 325120,
-      "source": "ERA Spells 0.9.4"
+      "source": "ERA Spells 0.9.4 Deep Freeze fix"
     },
     "Lang/ru/toxeos_native.json": {
       "sha256": "42379bfd55fb33ab017ea1186f57388aefc094612092983c34adecc868a29d0f",
@@ -1101,14 +1101,14 @@
       "source": "ERA Spells 0.7.6 Reinforcements integration"
     },
     "README.md": {
-      "sha256": "8f5cec0a20aa6a8177b7b24ece001b27f7ef94b6801a6c81d74606b3d42801bc",
-      "bytes": 7111,
-      "source": "ERA Spells 0.9.4"
+      "sha256": "54a37d6635c2f898cfbe8fab7cd9a2d9a8b343d12266136ce0db173f4e035715",
+      "bytes": 7299,
+      "source": "ERA Spells 0.9.4 Deep Freeze fix"
     },
     "README.ru.md": {
-      "sha256": "3fb2568bd78a52ed1f5b3c02374da2d92483eba72b3beb8d330313314c0cd315",
-      "bytes": 12068,
-      "source": "ERA Spells 0.9.4"
+      "sha256": "ef8435201403585208281ab61ca99967cf4e8115e2573e759e6e94f858a239bb",
+      "bytes": 12415,
+      "source": "ERA Spells 0.9.4 Deep Freeze fix"
     },
     "Screens/1.png": {
       "sha256": "e96939b784d17d35dd3b120324a3b0f0652df1476c219a317e84a430ca351196",
@@ -1173,14 +1173,14 @@
       "source": "ERA Spells 0.9.4"
     },
     "readme.txt": {
-      "sha256": "8f5cec0a20aa6a8177b7b24ece001b27f7ef94b6801a6c81d74606b3d42801bc",
-      "bytes": 7111,
-      "source": "ERA Spells 0.9.4"
+      "sha256": "54a37d6635c2f898cfbe8fab7cd9a2d9a8b343d12266136ce0db173f4e035715",
+      "bytes": 7299,
+      "source": "ERA Spells 0.9.4 Deep Freeze fix"
     },
     "readmeru.txt": {
-      "sha256": "3fb2568bd78a52ed1f5b3c02374da2d92483eba72b3beb8d330313314c0cd315",
-      "bytes": 12068,
-      "source": "ERA Spells 0.9.4"
+      "sha256": "ef8435201403585208281ab61ca99967cf4e8115e2573e759e6e94f858a239bb",
+      "bytes": 12415,
+      "source": "ERA Spells 0.9.4 Deep Freeze fix"
     },
     "Data/Defs/twcrport.def/0_124.png": {
       "sha256": "29b19a96693b30c8151736f78b9ee16e64d05c5115d51f54700bbda48d929b11",
@@ -1293,9 +1293,9 @@
       "source": "Approved Storm status icon"
     },
     "EraPlugins/ToxFreezeVisual.era": {
-      "sha256": "feddf3979c79b5a3ef565c9506975f849dc1b6f5f137af60933b4d784783ec93",
-      "bytes": 62976,
-      "source": "ERA Spells 0.9.3"
+      "sha256": "f49b26061da019c44a8a34e64f733787824c307244979ef536c9ad6baab3278c",
+      "bytes": 64000,
+      "source": "ERA Spells 0.9.4 Deep Freeze fix"
     },
     "Lang/tox_storm.json": {
       "sha256": "6e5d20d45b1f8824d0c7464a9a6ae8e399b15a56b30ff7798e629ed9f8644199",

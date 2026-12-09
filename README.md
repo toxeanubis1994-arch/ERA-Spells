@@ -5,6 +5,7 @@ New combat magic for Heroes III ERA: damage spells, control, protective effects 
 ## Latest release — 0.9.4
 
 - Storm is now a level 3 Air spell, with a 2% chance on the third floor of Mage Guilds. It can also appear at level 3 Shrines.
+- Deep Freeze now immobilizes undead creatures, Titans, and other creatures immune to mind spells. Frozen stacks skip their turns and cannot retaliate against the hit that breaks the ice.
 
 ## Compatibility
 
