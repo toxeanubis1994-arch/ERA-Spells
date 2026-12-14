@@ -2,7 +2,7 @@
 
 ## 0.9.51
 
-- Updated Tsunami with a thinner breaking crest and new splashes. Each affected stack takes damage as the wave reaches it.
+- Restored the Tsunami wave and impact timing from version 0.9.5.
 - Reworked Incineration. The flame erupts at the target’s feet. Surviving stacks briefly glow like embers, then the charcoal tint fades over 2.6 seconds.
 
 ## 0.9.5
