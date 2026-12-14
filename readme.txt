@@ -2,9 +2,10 @@
 
 New combat magic for Heroes III ERA: damage spells, control, protective effects and summons. Standalone mod by Toxeos, with English and Russian support and Map Editor integration.
 
-## Latest release — 0.9.5
+## Latest release — 0.9.51
 
-- Reworked the Tsunami spell animation. A single wave sweeps across the battlefield from left to right. Each affected enemy stack takes damage as the wave reaches it.
+- Updated Tsunami with a thinner breaking crest and new splashes. Each affected stack takes damage as the wave reaches it.
+- Reworked Incineration. The flame erupts at the target’s feet. Surviving stacks briefly glow like embers, then the charcoal tint fades over 2.6 seconds.
 
 ## Compatibility
 

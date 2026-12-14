@@ -1,5 +1,10 @@
 # ERA Spells — release history
 
+## 0.9.51
+
+- Updated Tsunami with a thinner breaking crest and new splashes. Each affected stack takes damage as the wave reaches it.
+- Reworked Incineration. The flame erupts at the target’s feet. Surviving stacks briefly glow like embers, then the charcoal tint fades over 2.6 seconds.
+
 ## 0.9.5
 
 - Reworked the Tsunami spell animation. A single wave sweeps across the battlefield from left to right. Each affected enemy stack takes damage as the wave reaches it.
