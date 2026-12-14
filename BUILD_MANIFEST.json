@@ -7,13 +7,13 @@
       "bytes": 9
     },
     "CHANGELOG.md": {
-      "sha256": "47590d1edcc377c65f7d1b362724f4d23b6dc9ddf78fde5afa3ea2c8e2892352",
-      "bytes": 11309,
+      "sha256": "4bbfd4d19c04d82543aad462098f36f50fd3586efbc33318eb13750434c3974c",
+      "bytes": 11355,
       "source": "ERA Spells 0.9.51"
     },
     "CHANGELOG.ru.md": {
-      "sha256": "2ecca50e2020dadbae412e6038680e8f286ebc0f9bdd72145b1374e43797c9b1",
-      "bytes": 19911,
+      "sha256": "27cbad654c24918fd68c8fc4f5261e998b2138c6d73263457f6973f83014d5aa",
+      "bytes": 20005,
       "source": "ERA Spells 0.9.51"
     },
     "COMPATIBILITY.json": {
@@ -550,8 +550,8 @@
       "source": "ERA Spells0.7.2 update2026-10-30"
     },
     "Data/ToxeosNative.pac": {
-      "sha256": "0a72f2993715549b810343d8804364f90773352e2aaf1289f3d09ca8fbd1e365",
-      "bytes": 6201697,
+      "sha256": "a43c45f85fe8d4b69493b9a1e8c917ef4e69f286d31609914bb33806a57a2430",
+      "bytes": 6203007,
       "source": "ERA Spells 0.9.51"
     },
     "Data/ToxeosNative.snd": {
@@ -1101,13 +1101,13 @@
       "source": "ERA Spells 0.7.6 Reinforcements integration"
     },
     "README.md": {
-      "sha256": "6fc8bde10cecc0877838517bf5f204c39413712956df6980ead34183505967d8",
-      "bytes": 7207,
+      "sha256": "0276882f3f104f447f67eee84330865f922a462da27394db9a3be8bb65b689be",
+      "bytes": 7253,
       "source": "ERA Spells 0.9.51"
     },
     "README.ru.md": {
-      "sha256": "6cfe239627ecdd92b861598079ddaba21ba8f323ce87ac54f42aebb6ac69d47d",
-      "bytes": 12220,
+      "sha256": "ea304943da4f0a5194dc8c3ac541dd29233b82e04a95c41de4c1c15887924bcd",
+      "bytes": 12314,
       "source": "ERA Spells 0.9.51"
     },
     "Screens/1.png": {
@@ -1173,13 +1173,13 @@
       "source": "ERA Spells 0.9.51"
     },
     "readme.txt": {
-      "sha256": "6fc8bde10cecc0877838517bf5f204c39413712956df6980ead34183505967d8",
-      "bytes": 7207,
+      "sha256": "0276882f3f104f447f67eee84330865f922a462da27394db9a3be8bb65b689be",
+      "bytes": 7253,
       "source": "ERA Spells 0.9.51"
     },
     "readmeru.txt": {
-      "sha256": "6cfe239627ecdd92b861598079ddaba21ba8f323ce87ac54f42aebb6ac69d47d",
-      "bytes": 12220,
+      "sha256": "ea304943da4f0a5194dc8c3ac541dd29233b82e04a95c41de4c1c15887924bcd",
+      "bytes": 12314,
       "source": "ERA Spells 0.9.51"
     },
     "Data/Defs/twcrport.def/0_124.png": {

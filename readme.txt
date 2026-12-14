@@ -5,7 +5,7 @@ New combat magic for Heroes III ERA: damage spells, control, protective effects 
 ## Latest release — 0.9.51
 
 - Restored the Tsunami wave and impact timing from version 0.9.5.
-- Reworked Incineration. The flame erupts at the target’s feet. Surviving stacks briefly glow like embers, then the charcoal tint fades over 2.6 seconds.
+- Reworked Incineration. The flame erupts at the target’s feet. Surviving stacks briefly glow like embers, then the charcoal tint fades over 2.6 seconds. Fixed cyan streaks around the fire and smoke.
 
 ## Compatibility
 
