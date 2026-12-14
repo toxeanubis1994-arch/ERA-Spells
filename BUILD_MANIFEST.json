@@ -1,25 +1,25 @@
 {
-  "version": "0.9.4",
-  "status": "ERA Spells 0.9.4",
+  "version": "0.9.5",
+  "status": "ERA Spells 0.9.5",
   "files": {
     ".gitattributes": {
       "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
       "bytes": 9
     },
     "CHANGELOG.md": {
-      "sha256": "686de23155d18b6da325a53e3dc17fad081677bb4c4cf32622590cdaad40fa88",
-      "bytes": 10897,
-      "source": "ERA Spells 0.9.4 Deep Freeze fix"
+      "sha256": "e9072e43c8fa59e87c12f3607f200c4ed2d9211f07886e67bf603233ca4e2f1b",
+      "bytes": 11075,
+      "source": "ERA Spells 0.9.5"
     },
     "CHANGELOG.ru.md": {
-      "sha256": "4b8c50647d1617569e2d8ab6118b717a8535fe3381f1900aee1749c5901b7003",
-      "bytes": 19120,
-      "source": "ERA Spells 0.9.4 Deep Freeze fix"
+      "sha256": "aaf5ef8b493510571967dae89a1f2fe017d5b840e2a4bc9eb047439b0605b80d",
+      "bytes": 19468,
+      "source": "ERA Spells 0.9.5"
     },
     "COMPATIBILITY.json": {
-      "sha256": "ab3d296bf24c3496064b3f81a23d4b0393312a0710ca9eb725d035d9db501d0e",
-      "bytes": 4066,
-      "source": "ERA Spells 0.9.4"
+      "sha256": "ca393f0fd41d2bc3779921ae3555277b7f43b212fff97455b795b8e7bf5bbcfc",
+      "bytes": 4215,
+      "source": "ERA Spells 0.9.5"
     },
     "Data/Defs/invis.def/0_0.png": {
       "sha256": "9000b3a07d4dc036034b73b91c0873a1845e56bbaada09312823d67db0cdd3b8",
@@ -550,14 +550,14 @@
       "source": "ERA Spells0.7.2 update2026-10-30"
     },
     "Data/ToxeosNative.pac": {
-      "sha256": "0103a8b1cba9137733ddd4be5625bfa27b5a24cad27d3d77137238ec2d57993d",
-      "bytes": 2661249,
-      "source": "Approved Storm status icon"
+      "sha256": "e54a90986f2b1c10d2da19c0cc737486ad1d507264f4c0b9f9bed8839afc57d4",
+      "bytes": 6109584,
+      "source": "ERA Spells 0.9.5"
     },
     "Data/ToxeosNative.snd": {
-      "sha256": "970efa7d3445a0624627be773172818271d26c3b3ccb21e97cc189c69102fce5",
+      "sha256": "4834592538997675606743084e10a3e9700a8b8281b0987482504068a2bd139b",
       "bytes": 1343702,
-      "source": "ERA Spells 0.9.0"
+      "source": "ERA Spells 0.9.5"
     },
     "Data/pcx/ACB099.png": {
       "sha256": "080362c46c3a37dd30c54f019a77735b15ae597297654cb6344a7adac3669fb8",
@@ -1086,9 +1086,9 @@
       "source": "ERA Spells 0.8.1"
     },
     "EraPlugins/ToxeosBlizzard.era": {
-      "sha256": "da79d26b7f23b3360ede615ddee53417188f9e78bc9e11243965770b08355d31",
-      "bytes": 325120,
-      "source": "ERA Spells 0.9.4 Deep Freeze fix"
+      "sha256": "9f40db577b0a9060de199ec6661ad43767d2641efa59ac0dacdc77f488b3b045",
+      "bytes": 343040,
+      "source": "ERA Spells 0.9.5"
     },
     "Lang/ru/toxeos_native.json": {
       "sha256": "42379bfd55fb33ab017ea1186f57388aefc094612092983c34adecc868a29d0f",
@@ -1101,14 +1101,14 @@
       "source": "ERA Spells 0.7.6 Reinforcements integration"
     },
     "README.md": {
-      "sha256": "54a37d6635c2f898cfbe8fab7cd9a2d9a8b343d12266136ce0db173f4e035715",
-      "bytes": 7299,
-      "source": "ERA Spells 0.9.4 Deep Freeze fix"
+      "sha256": "5b65149328600687ef4b89a47223e277616916a50c5789c82b7ac956f34703bf",
+      "bytes": 7151,
+      "source": "ERA Spells 0.9.5"
     },
     "README.ru.md": {
-      "sha256": "ef8435201403585208281ab61ca99967cf4e8115e2573e759e6e94f858a239bb",
-      "bytes": 12415,
-      "source": "ERA Spells 0.9.4 Deep Freeze fix"
+      "sha256": "08e520f6e3b8a07cadac54cc8014d3967d646b17de13171590ee54313a387c1b",
+      "bytes": 12125,
+      "source": "ERA Spells 0.9.5"
     },
     "Screens/1.png": {
       "sha256": "e96939b784d17d35dd3b120324a3b0f0652df1476c219a317e84a430ca351196",
@@ -1168,19 +1168,19 @@
       "bytes": 310005
     },
     "mod.json": {
-      "sha256": "607f26a0808a3d7cc1e2ec7bccf7fa39e13aee2dc8519ef531b3c7b1e8ac3e80",
+      "sha256": "b278db548004366e3637fb5ef927d281c68b4ab3a648b356d9bd628194e4be71",
       "bytes": 681,
-      "source": "ERA Spells 0.9.4"
+      "source": "ERA Spells 0.9.5"
     },
     "readme.txt": {
-      "sha256": "54a37d6635c2f898cfbe8fab7cd9a2d9a8b343d12266136ce0db173f4e035715",
-      "bytes": 7299,
-      "source": "ERA Spells 0.9.4 Deep Freeze fix"
+      "sha256": "5b65149328600687ef4b89a47223e277616916a50c5789c82b7ac956f34703bf",
+      "bytes": 7151,
+      "source": "ERA Spells 0.9.5"
     },
     "readmeru.txt": {
-      "sha256": "ef8435201403585208281ab61ca99967cf4e8115e2573e759e6e94f858a239bb",
-      "bytes": 12415,
-      "source": "ERA Spells 0.9.4 Deep Freeze fix"
+      "sha256": "08e520f6e3b8a07cadac54cc8014d3967d646b17de13171590ee54313a387c1b",
+      "bytes": 12125,
+      "source": "ERA Spells 0.9.5"
     },
     "Data/Defs/twcrport.def/0_124.png": {
       "sha256": "29b19a96693b30c8151736f78b9ee16e64d05c5115d51f54700bbda48d929b11",

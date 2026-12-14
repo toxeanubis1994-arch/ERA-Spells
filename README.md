@@ -2,10 +2,9 @@
 
 New combat magic for Heroes III ERA: damage spells, control, protective effects and summons. Standalone mod by Toxeos, with English and Russian support and Map Editor integration.
 
-## Latest release — 0.9.4
+## Latest release — 0.9.5
 
-- Storm is now a level 3 Air spell, with a 2% chance on the third floor of Mage Guilds. It can also appear at level 3 Shrines.
-- Deep Freeze now immobilizes undead creatures, Titans, and other creatures immune to mind spells. Frozen stacks skip their turns and cannot retaliate against the hit that breaks the ice.
+- Reworked the Tsunami spell animation. A single wave sweeps across the battlefield from left to right. Each affected enemy stack takes damage as the wave reaches it.
 
 ## Compatibility
 

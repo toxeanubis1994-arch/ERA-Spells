@@ -1,5 +1,9 @@
 # ERA Spells — release history
 
+## 0.9.5
+
+- Reworked the Tsunami spell animation. A single wave sweeps across the battlefield from left to right. Each affected enemy stack takes damage as the wave reaches it.
+
 ## 0.9.4
 
 - Storm is now a level 3 Air spell, with a 2% chance on the third floor of Mage Guilds. It can also appear at level 3 Shrines.
