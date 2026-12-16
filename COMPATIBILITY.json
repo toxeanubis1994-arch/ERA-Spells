@@ -1,5 +1,5 @@
 {
-  "version": "0.9.51",
+  "version": "0.9.6",
   "gameplay_scope": "Current author-maintained ERA Spells; author approved Survey miniature and supplied current spellbook screenshots",
   "automated": {
     "standalone_callback_checks": 45381,
@@ -37,7 +37,7 @@
     "generation_catalog_105": "Production TSV: 9 town types, 100 rolls per town, shrine ID 104, GEM count/chances",
     "generation_catalog_106": "Production TSV, nine town lotteries, level-three shrine, GEM count/chances and map bans",
     "tsunami": "83 frames compared to story, HD offsets, per-stack impact, immunity, lethal damage and missing-resource fallback in isolated tests",
-    "incineration": "Isolated x86 tests of initial damage, palette isolation, smoke, expiry and battle reset"
+    "incineration": "Isolated target heating, pillar timing, charcoal, death and reset"
   },
   "pending": [
     "New Vampire Lord life-drain presentation in game",
@@ -151,8 +151,9 @@
     "guild_percent": 2
   },
   "deep_freeze_visual": {
-    "dark_blue": true,
-    "frozen_idle_pose": true
+    "pale_rime": true,
+    "frozen_idle_pose": true,
+    "hold_first_hit": true
   },
   "adventure_startup": {
     "tested_core_spell_count": 106,

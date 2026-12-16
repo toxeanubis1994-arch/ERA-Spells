@@ -2,10 +2,13 @@
 
 New combat magic for Heroes III ERA: damage spells, control, protective effects and summons. Standalone mod by Toxeos, with English and Russian support and Map Editor integration.
 
-## Latest release — 0.9.51
+## Latest release — 0.9.6
 
-- Restored the Tsunami wave and impact timing from version 0.9.5.
-- Reworked Incineration. The flame erupts at the target’s feet. Surviving stacks briefly glow like embers, then the charcoal tint fades over 2.6 seconds. Fixed cyan streaks around the fire and smoke.
+- Tsunami sweeps across the battlefield with a new wave crest. Each affected stack reacts as the wave reaches it.
+- Blizzard now uses a 27-frame flurry of snow. Its area of effect is unchanged.
+- Deep Freeze coats the target in pale frost from top to bottom. Surviving stacks stay still and keep their frozen colour during the initial hit. Shards fly off when the ice breaks.
+- Incineration raises a pillar of fire at the target’s feet. The stack glows red, then surviving creatures turn to charcoal and regain their colour over 2.6 seconds. Updated the spell sound.
+- Clarified Restoration’s description. It brings golems and machines back into the fight and does not affect elementals.
 
 ## Compatibility
 

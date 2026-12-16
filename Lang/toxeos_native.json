@@ -72,7 +72,7 @@
       "CONFUSION_DURATION_H3": "Spell duration equals the hero's Spell Power.",
       "CONFUSION_STATUS_DESCRIPTION": "{Confusion}\n\nThe stack is confused and cannot retaliate.",
       "CONFUSION_REMAINING_ROUNDS": "Rounds remaining: ",
-      "RESTORATION_BODY_H3": "Restores machines and golems. Elementals can be restored only after the corresponding Wizard Academy course has been learned.",
+      "RESTORATION_BODY_H3": "Restores health to a friendly stack of golems or machines and brings fallen units back to life.\n\nDoes not affect elementals.",
       "RESTORATION_AMOUNT_PREFIX": "\nRestores ",
       "RESTORATION_AMOUNT_SUFFIX": " Health.",
       "RESTORATION_HINT_PREFIX": " (restores ",

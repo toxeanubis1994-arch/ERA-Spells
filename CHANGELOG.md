@@ -1,5 +1,13 @@
 # ERA Spells — release history
 
+## 0.9.6
+
+- Tsunami sweeps across the battlefield with a new wave crest. Each affected stack reacts as the wave reaches it.
+- Blizzard now uses a 27-frame flurry of snow. Its area of effect is unchanged.
+- Deep Freeze coats the target in pale frost from top to bottom. Surviving stacks stay still and keep their frozen colour during the initial hit. Shards fly off when the ice breaks.
+- Incineration raises a pillar of fire at the target’s feet. The stack glows red, then surviving creatures turn to charcoal and regain their colour over 2.6 seconds. Updated the spell sound.
+- Clarified Restoration’s description. It brings golems and machines back into the fight and does not affect elementals.
+
 ## 0.9.51
 
 - Restored the Tsunami wave and impact timing from version 0.9.5.
