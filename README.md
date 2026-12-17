@@ -2,7 +2,13 @@
 
 New combat magic for Heroes III ERA: damage spells, control, protective effects and summons. Standalone mod by Toxeos, with English and Russian support and Map Editor integration.
 
-## Latest release — 0.9.6
+## Latest release — 0.9.61
+
+- Strength is now called Water Shield. Updated its description, icons and sound. The new battle animation shows water curling around a shield bearing a seahorse.
+- Redrew the Ice Dragon and Fury of the Elements icons in the spellbook, on scrolls, in the scenario window and on the status panel.
+- Updated the crest and hit timing of Tsunami. Ice now shatters as the wave hits a frozen stack without interrupting the wave.
+
+## 0.9.6
 
 - Tsunami sweeps across the battlefield with a new wave crest. Each affected stack reacts as the wave reaches it.
 - Blizzard now uses a 27-frame flurry of snow. Its area of effect is unchanged.
@@ -63,7 +69,7 @@ New combat magic for Heroes III ERA: damage spells, control, protective effects 
 
 - **Mobility** — Adds 300 movement points. A battle victory is required between repeated casts that day.
 
-- **Strength** — A 3-round Water shield absorbing 17 × Spell Power + 10/10/20/45 damage.
+- **Water Shield** — A 3-round Water shield absorbing 17 × Spell Power + 10/10/20/45 damage.
 
 - **Vampirism** — Drains 15/20/25/30% of damage dealt to the primary living target in melee; maximum Health is reduced by 25/20/15/10%. Cure removes the effect. Healing plays the native Vampire Lord life-drain effect.
 - **Reinforcements** — a level 3 Fire adventure spell. It transfers troops from the nearest owned town, or from a chosen owned town with Fire Magic. Each hero can cast it once per day for 20 / 18 / 16 / 14 mana.

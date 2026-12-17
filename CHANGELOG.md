@@ -1,5 +1,11 @@
 # ERA Spells — release history
 
+## 0.9.61
+
+- Strength is now called Water Shield. Updated its description, icons and sound. The new battle animation shows water curling around a shield bearing a seahorse.
+- Redrew the Ice Dragon and Fury of the Elements icons in the spellbook, on scrolls, in the scenario window and on the status panel.
+- Updated the crest and hit timing of Tsunami. Ice now shatters as the wave hits a frozen stack without interrupting the wave.
+
 ## 0.9.6
 
 - Tsunami sweeps across the battlefield with a new wave crest. Each affected stack reacts as the wave reaches it.
