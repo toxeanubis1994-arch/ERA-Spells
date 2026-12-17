@@ -1293,8 +1293,8 @@
       "source": "Approved Storm status icon"
     },
     "EraPlugins/ToxFreezeVisual.era": {
-      "sha256": "31af86a53c750a28c39bd09126721b04498aeb726547d694569c63979505c9bd",
-      "bytes": 68608,
+      "sha256": "53a145f929016092796d6aa347275ea52e106e7d3e9c2d67c15180ef15c3904c",
+      "bytes": 71168,
       "source": "ERA Spells 0.9.6"
     },
     "Lang/tox_storm.json": {
