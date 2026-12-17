@@ -2,6 +2,7 @@
 
 ## 0.9.62
 
+- Incineration now uses the same sound as the TOXEOS campaign build.
 - Fixed immunity checks for custom offensive spells. A fully immune stack is no longer a valid target for a single-target spell such as Incineration or Deep Freeze. Partial resistance still works normally.
 - Blizzard can be aimed at any playable hex, even an empty one or a hex occupied by an immune stack. Immune troops in the area take no damage and are not slowed.
 - Cataclysm and Tsunami can be cast even when no stack can be affected. Each immune troop is skipped before damage or secondary effects.

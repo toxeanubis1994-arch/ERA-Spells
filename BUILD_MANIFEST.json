@@ -7,14 +7,14 @@
       "bytes": 9
     },
     "CHANGELOG.md": {
-      "bytes": 13009,
-      "sha256": "fd3a4735381eca6e8f5146fb2a095f49d7461b1f1a04835dab35ebe2e4d9e391",
-      "source": "ERA Spells 0.9.62"
+      "bytes": 13078,
+      "sha256": "93575572743d32271e9ab27776237856d648202c316bd77866e91f2175086b3b",
+      "source": "ERA Spells 0.9.62 Incineration audio sync"
     },
     "CHANGELOG.ru.md": {
-      "bytes": 23040,
-      "sha256": "a14baaa9112858d31826d54c679e6e741cbd43d6bb4b0a39e8a89b891dad22e7",
-      "source": "ERA Spells 0.9.62"
+      "bytes": 23140,
+      "sha256": "8edd242778a16d0382939397fef4a308c777e9d216290bdb6b7d14fda2fcbfe9",
+      "source": "ERA Spells 0.9.62 Incineration audio sync"
     },
     "COMPATIBILITY.json": {
       "bytes": 4726,
@@ -555,9 +555,9 @@
       "source": "ERA Spells 0.9.61"
     },
     "Data/ToxeosNative.snd": {
-      "sha256": "730c57066ac60e4a971d046a231399478756024a95f6d73045da30520e275b86",
-      "bytes": 1303274,
-      "source": "ERA Spells 0.9.61"
+      "sha256": "e029540605866ebf0353394a20aba17b3c6f216798276382a0a669e034ec4b08",
+      "bytes": 1302250,
+      "source": "ERA Spells 0.9.62 Incineration audio sync"
     },
     "Data/pcx/ACB099.png": {
       "sha256": "080362c46c3a37dd30c54f019a77735b15ae597297654cb6344a7adac3669fb8",
