@@ -2,7 +2,13 @@
 
 New combat magic for Heroes III ERA: damage spells, control, protective effects and summons. Standalone mod by Toxeos, with English and Russian support and Map Editor integration.
 
-## Latest release — 0.9.61
+## Latest release — 0.9.62
+
+- Fixed immunity checks for custom offensive spells. A fully immune stack is no longer a valid target for a single-target spell such as Incineration or Deep Freeze. Partial resistance still works normally.
+- Blizzard can be aimed at any playable hex, even an empty one or a hex occupied by an immune stack. Immune troops in the area take no damage and are not slowed.
+- Cataclysm and Tsunami can be cast even when no stack can be affected. Each immune troop is skipped before damage or secondary effects.
+
+## 0.9.61
 
 - Strength is now called Water Shield. Updated its description, icons and sound. The new battle animation shows water curling around a shield bearing a seahorse.
 - Redrew the Ice Dragon and Fury of the Elements icons in the spellbook, on scrolls, in the scenario window and on the status panel.
