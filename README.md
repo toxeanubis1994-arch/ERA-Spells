@@ -14,14 +14,6 @@ New combat magic for Heroes III ERA: damage spells, control, protective effects 
 - Redrew the Ice Dragon and Fury of the Elements icons in the spellbook, on scrolls, in the scenario window and on the status panel.
 - Updated the crest and hit timing of Tsunami. Ice now shatters as the wave hits a frozen stack without interrupting the wave.
 
-## 0.9.6
-
-- Tsunami sweeps across the battlefield with a new wave crest. Each affected stack reacts as the wave reaches it.
-- Blizzard now uses a 27-frame flurry of snow. Its area of effect is unchanged.
-- Deep Freeze coats the target in pale frost from top to bottom. Surviving stacks stay still and keep their frozen colour during the initial hit. Shards fly off when the ice breaks.
-- Incineration raises a pillar of fire at the target’s feet. The stack glows red, then surviving creatures turn to charcoal and regain their colour over 2.6 seconds. Updated the spell sound.
-- Clarified Restoration’s description. It brings golems and machines back into the fight and does not affect elementals.
-
 ## Compatibility
 
 - **GEM**: uses the native spell catalog; no changes to GEM files are required. Research lists already stored in older saves are not rebuilt.
