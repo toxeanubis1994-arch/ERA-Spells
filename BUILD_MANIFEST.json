@@ -17,8 +17,8 @@
       "source": "ERA Spells 0.9.8"
     },
     "COMPATIBILITY.json": {
-      "bytes": 5093,
-      "sha256": "1fb03eaec91cd0361ad0940a3a7aca27af6e8d6d9c16a9a116e17a3c9c2246e9",
+      "bytes": 5205,
+      "sha256": "1cc5d15a6890cb4cabeb9a9957c1cd4716edefb7a6c9a8771e62c3c89fbded1a",
       "source": "ERA Spells 0.9.8"
     },
     "Data/Defs/cprsmall.def/0_124.png": {
@@ -1207,7 +1207,7 @@
     },
     "EraPlugins/ToxSpellRanks.era": {
       "bytes": 755200,
-      "sha256": "a02740d51ba21036ae8f0b110d78e1d910067e25f9afa61127dbb3296c9f893f",
+      "sha256": "730310a322f22c7843d6723a55c793a93770fd3bc47f1ad620b7643315c06537",
       "source": "ERA Spells 0.9.8"
     },
     "EraPlugins/ToxSpellTargetImmunity.era": {
@@ -1226,8 +1226,8 @@
       "source": "ERA Spells 0.9.8"
     },
     "EraPlugins/ToxStormSingle.era": {
-      "bytes": 93184,
-      "sha256": "11a2eb85a99972e2cc3e8abaebc4441e9e9f31974fa9b1a32121896cc71b7373",
+      "bytes": 93696,
+      "sha256": "e3274e4308b42f9a49b71f1976319cab8670ebd799915fb7cb9e66d588b90e43",
       "source": "ERA Spells 0.9.8"
     },
     "EraPlugins/ToxZBattleLog.era": {
