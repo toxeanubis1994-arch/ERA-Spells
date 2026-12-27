@@ -1,5 +1,14 @@
 # ERA Spells — release history
 
+## 0.9.8
+
+- **Storm is now Tornado.** Each cast places one moving vortex on a single hex. It deals more damage, pushes troops one hex and ends their turn. Nearby archers cannot shoot. At the limit, a new cast replaces your oldest vortex.
+- Tornado has new icons and new animations for forming, spinning, moving and dispersing. Updated Invisibility and the Water Shield status icon. Revised the artwork for Survey, Tsunami, Cataclysm, Flame Spirit and Mobility across the relevant panels.
+- The battle log now reports custom spell casts, damage absorbed by Water Shield and shield destruction. Status panels show the applied spell tier and remaining shield strength.
+- Rampage is now a mind spell. Ice Dragon takes one fewer hit to destroy.
+- Advanced Classes Mod adds Master and Grandmaster bonuses when enabled. Without ACM the standard ERA Spells rules apply.
+- Choose which spells can appear randomly in Mage Guilds, Shrines, scrolls, pyramids and the Conflux Grail in `ToxData/spell_generation.ini`.
+
 ## 0.9.62
 
 - Incineration now uses the same sound as the TOXEOS campaign build.

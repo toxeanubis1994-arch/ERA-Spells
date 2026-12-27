@@ -5,8 +5,8 @@
   },
   "description": {
     "short": {
-      "en_US": "New combat spells, protective effects and summons. English/Russian; Map Editor support.",
-      "ru_RU": "Новые боевые заклинания, защита и призывы. Русский/английский языки, поддержка редактора карт."
+      "en_US": "New spells for ERA. Tornado, battle log updates, ACM bonuses and configurable spell generation.",
+      "ru_RU": "Новые заклинания для ERA. Торнадо, журнал боя, бонусы ACM и настройка появления заклинаний."
     },
     "full": {
       "en_US": "readme.txt",
@@ -14,7 +14,7 @@
     }
   },
   "author": "Toxeos",
-  "mod_version": "0.9.62",
+  "mod_version": "0.9.8",
   "platform": "era",
   "info_version": "1.0",
   "priority": 2,

@@ -2,28 +2,25 @@
 
 New combat magic for Heroes III ERA: damage spells, control, protective effects and summons. Standalone mod by Toxeos, with English and Russian support and Map Editor integration.
 
-## Latest release — 0.9.62
+## Latest release — 0.9.8
 
-- Fixed immunity checks for custom offensive spells. A fully immune stack is no longer a valid target for a single-target spell such as Incineration or Deep Freeze. Partial resistance still works normally.
-- Blizzard can be aimed at any playable hex, even an empty one or a hex occupied by an immune stack. Immune troops in the area take no damage and are not slowed.
-- Cataclysm and Tsunami can be cast even when no stack can be affected. Each immune troop is skipped before damage or secondary effects.
-
-## 0.9.61
-
-- Strength is now called Water Shield. Updated its description, icons and sound. The new battle animation shows water curling around a shield bearing a seahorse.
-- Redrew the Ice Dragon and Fury of the Elements icons in the spellbook, on scrolls, in the scenario window and on the status panel.
-- Updated the crest and hit timing of Tsunami. Ice now shatters as the wave hits a frozen stack without interrupting the wave.
+- **Storm is now Tornado.** Each cast places one moving vortex on a single hex. It deals more damage, pushes troops one hex and ends their turn. Nearby archers cannot shoot. At the limit, a new cast replaces your oldest vortex.
+- Tornado has new icons and new animations for forming, spinning, moving and dispersing. Updated Invisibility and the Water Shield status icon. Revised the artwork for Survey, Tsunami, Cataclysm, Flame Spirit and Mobility across the relevant panels.
+- The battle log now reports custom spell casts, damage absorbed by Water Shield and shield destruction. Status panels show the applied spell tier and remaining shield strength.
+- Rampage is now a mind spell. Ice Dragon takes one fewer hit to destroy.
+- Advanced Classes Mod adds Master and Grandmaster bonuses when enabled. Without ACM the standard ERA Spells rules apply.
+- Choose which spells can appear randomly in Mage Guilds, Shrines, scrolls, pyramids and the Conflux Grail in `ToxData/spell_generation.ini`.
 
 ## Compatibility
 
 - **GEM**: uses the native spell catalog; no changes to GEM files are required. Research lists already stored in older saves are not rebuilt.
 - **JS / InstantAnim, TUM / Amethyst**: the 0.6 Beta build was checked in Complete with these mods enabled; Heavenly Shield and custom effect icons work in that test. Amethyst and TUM are optional.
-- **ACM**: includes a fix for access to spell descriptions and parameters. Full Master/Grandmaster gameplay verification is pending; additional high-tier mechanics for the new spells are not included.
+- **ACM** — enable Advanced Classes Mod and restart the game to use Master and Grandmaster bonuses.
 - Requires **ERA/WoG and ERA Erm Framework**. Do not combine with story Toxeos or another mod replacing the same spell tables.
 
 ## Spells
 
-- **Storm** is a level 3 Air spell. It creates 1/2/3/4 vortices by Air Magic mastery for three rounds. Troops take damage when they enter a vortex, lose flight while inside and deal 25% less ranged damage. Costs 11 mana without Air Magic and 9 with it.
+- **Tornado** — level 3 Air spell. Each round the vortex moves one hex. Magic immunity prevents damage. The stack still loses its turn and is pushed if there is room. With no skill, Basic, Advanced or Expert Air Magic, maintain up to 1/1/2/3 vortices respectively. Each expires after 3/4/5/6 rounds or 1/2/2/3 hits.
 
 - **Blizzard** — Damages the target and stacks on adjacent hexes, reducing Speed by 2. The slow lasts 2/4/6 rounds according to mastery; Speed cannot fall below 2.
 
@@ -39,7 +36,7 @@ New combat magic for Heroes III ERA: damage spells, control, protective effects 
 
 - **Heavenly Shield** — Protects against physical damage, but not magical damage. It ends after its duration or hit limit is reached; limits depend on mastery.
 
-- **Rampage** — Temporarily doubles a friendly stack's direct damage, including retaliation.
+- **Rampage** — a mind spell. Titans and undead are immune. Temporarily doubles a friendly stack's direct damage, including retaliation.
 
 - **Summon Flame Spirit** — Summons one creature named Flame Spirit whose stats depend on hero level, Spell Power, Fire Magic, and the living army. Mana cost starts increasing at level 20. It flies, attacks three targets without retaliation and has Fire Shield. On death or replacement it releases Inferno. Recasting replaces the previous Flame Spirit.
 
@@ -57,7 +54,7 @@ New combat magic for Heroes III ERA: damage spells, control, protective effects 
 
 - **Tsunami** — Damages all enemy stacks except war machines.
 
-- **Ice Dragon** — Summons a non-living, two-hex Ice Dragon protected against Water and Mind magic. Durability is measured in hits. Base cost: 25 mana. Available only through manual assignment, not random guilds or shrines.
+- **Ice Dragon** — Summons a non-living, two-hex Ice Dragon protected against Water and Mind magic. Durability is measured in hits. Base cost: 25 mana. Excluded from random guilds and shrines by default.
 
 - **Fury of the Elements** — Unleashes the power of all four elements against a selected enemy stack. A rare spell that is not granted by elemental books.
 
@@ -72,7 +69,19 @@ New combat magic for Heroes III ERA: damage spells, control, protective effects 
 - **Vampirism** — Drains 15/20/25/30% of damage dealt to the primary living target in melee; maximum Health is reduced by 25/20/15/10%. Cure removes the effect. Healing plays the native Vampire Lord life-drain effect.
 - **Reinforcements** — a level 3 Fire adventure spell. It transfers troops from the nearest owned town, or from a chosen owned town with Fire Magic. Each hero can cast it once per day for 20 / 18 / 16 / 14 mana.
 
+## Master and Grandmaster in ACM
+
+School damage increases by 10% at Master and 25% at Grandmaster. Fury of the Elements combines the bonuses of each mastered school.
+
+- Tornado supports four active vortices. At Grandmaster each lasts seven rounds or four hits.
+- Earth Bonds places one additional obstacle at random at Master and two at Grandmaster.
+- Heavenly Shield lasts an extra round and absorbs one more hit at Grandmaster.
+- Incineration deals half damage immediately and a further 100% in total over the next three rounds. After its initial hit, Wasp Swarm deals 50% damage per round for two more rounds at Master or three at Grandmaster.
+- Ice Dragon withstands one additional hit at Master and two at Grandmaster. Grandmaster Cataclysm cannot stun friendly troops.
+
 ## Acquisition and Map Editor
+
+In `ToxData/spell_generation.ini` (Windows-1251), set each spell to 1 to allow it or 0 to exclude it under Guild, Shrine, Scroll, Pyramid and Grail. Spell level and map restrictions still apply. Predefined scrolls and spells already granted stay unchanged.
 
 Assign spells to heroes, Mage Guilds, Shrines and other supported sources in ERA Map Editor; assignments are saved in the map. Ordinary custom spells can also appear randomly in guilds and shrines, less often than stock spells. Configure generation in `ToxData/spell_generation.tsv`. Fury of the Elements retains its separate rare chance. Summon Flame Spirit does not generate in Rampart, Tower or Necropolis. Ice Dragon and Fury of the Elements are excluded from elemental books.
 

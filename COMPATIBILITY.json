@@ -1,6 +1,6 @@
 {
-  "version": "0.9.62",
-  "gameplay_scope": "Current author-maintained ERA Spells; author approved Survey miniature and supplied current spellbook screenshots",
+  "version": "0.9.8",
+  "gameplay_scope": "ERA Spells standalone with optional ACM school ranks and spell generation filters",
   "automated": {
     "standalone_callback_checks": 45381,
     "story_callback_checks": 44132,
@@ -56,6 +56,28 @@
         81
       ],
       "live_battle_claimed": false
+    },
+    "release_098": {
+      "profiles": [
+        "ERA",
+        "ERA HD"
+      ],
+      "isolated": true,
+      "rank_and_immunity_joint_checks": {
+        "story": 273,
+        "standalone": 276
+      },
+      "tornado_checks": {
+        "story": 3036,
+        "standalone": 3016
+      },
+      "tornado_def_frames": [
+        19,
+        14,
+        14,
+        10
+      ],
+      "live_game_test": false
     }
   },
   "pending": [
@@ -136,38 +158,34 @@
   },
   "storm": {
     "id": 105,
+    "name": "Tornado",
     "school": "Air",
     "level": 3,
-    "hexes": [
+    "hexes_per_cast": 1,
+    "active_per_side": [
+      1,
       1,
       2,
+      3
+    ],
+    "rounds": [
       3,
-      4
+      4,
+      5,
+      6
     ],
-    "duration_rounds": 3,
-    "mana": [
-      11,
-      9,
-      9,
-      9
+    "hits": [
+      1,
+      2,
+      2,
+      3
     ],
-    "spell_power_coefficient": [
-      11,
-      12,
-      12,
-      12
-    ],
-    "flat_damage": [
-      11,
-      12,
-      24,
-      60
-    ],
-    "entry_school": "Air",
-    "ranged_damage_reduction_percent": 25,
-    "grounds_flying_stacks": true,
-    "entry_damage_percent": 95,
-    "guild_percent": 2
+    "recast": "replace oldest allied vortex",
+    "adjacent_shooting_block": true,
+    "immunity": "damage only",
+    "acm_master_limit": 4,
+    "acm_grandmaster_rounds": 7,
+    "acm_grandmaster_hits": 4
   },
   "deep_freeze_visual": {
     "pale_rime": true,
