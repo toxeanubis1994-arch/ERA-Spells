@@ -1212,7 +1212,7 @@
     },
     "EraPlugins/ToxSpellTargetImmunity.era": {
       "bytes": 64512,
-      "sha256": "a21581371e4cd35214d7e0faf4404d4ecd9a0cea48fc0ad994d114d40fb86a2e",
+      "sha256": "0c355f580359b8345e183eb9f0a270e0101660d47d191496f20456d793d6a276",
       "source": "ERA Spells 0.9.8"
     },
     "EraPlugins/ToxSpellTransport.era": {
