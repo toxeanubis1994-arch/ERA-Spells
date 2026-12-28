@@ -620,9 +620,9 @@
       "source": "ERA Spells0.7.4 targeted fixes2026-11-05"
     },
     "Data/ToxeosNative.pac": {
-      "bytes": 6484565,
-      "sha256": "67667893c5cbf90a5cc2443b6e7d0d55e6622fd8bc2f662b5d96b48627e8d808",
-      "source": "ERA Spells 0.9.81"
+      "bytes": 6532031,
+      "sha256": "626be3777a94e6e5d4951cd174601737bd4c216a698fa471af1471b150d2962d",
+      "source": "ERA Spells 0.9.81 Story battle animation sync 2026-12-29"
     },
     "Data/ToxeosNative.snd": {
       "sha256": "e029540605866ebf0353394a20aba17b3c6f216798276382a0a669e034ec4b08",
