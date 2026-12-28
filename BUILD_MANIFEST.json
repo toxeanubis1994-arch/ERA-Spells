@@ -1211,9 +1211,9 @@
       "source": "ERA Spells 0.9.8"
     },
     "EraPlugins/ToxSpellTargetImmunity.era": {
-      "bytes": 540672,
-      "sha256": "e8964b7ad38fc78d7a534feca410aa2e7b413815eae77877d8a5fbfc6ae25216",
-      "source": "ERA Spells 0.9.81"
+      "bytes": 541696,
+      "sha256": "d63ca71c2a87fa5ce3fcb4000bdcbcc98df9a5c9b01ac6da9945b02debdd6fbc",
+      "source": "ERA Spells 0.9.81 Rampage targeting correction 2026-12-29"
     },
     "EraPlugins/ToxSpellTransport.era": {
       "bytes": 1498112,
