@@ -1206,8 +1206,8 @@
       "bytes": 826368
     },
     "EraPlugins/ToxSpellRanks.era": {
-      "bytes": 755200,
-      "sha256": "730310a322f22c7843d6723a55c793a93770fd3bc47f1ad620b7643315c06537",
+      "bytes": 755712,
+      "sha256": "736cbdc72d80ebc5e783c09946684ef1ff7cf36ee4038c40b2a6c4756019cc54",
       "source": "ERA Spells 0.9.8"
     },
     "EraPlugins/ToxSpellTargetImmunity.era": {
@@ -1227,7 +1227,7 @@
     },
     "EraPlugins/ToxStormSingle.era": {
       "bytes": 93696,
-      "sha256": "5e0dd845e85e9461f4d3f48e24dac5f63b6fcbcdccd2dfc15fa4a992925a0944",
+      "sha256": "036facfc905e121b2c5eef859eb1cafaf1d1f566f2185f54202106a64d90623a",
       "source": "ERA Spells 0.9.8"
     },
     "EraPlugins/ToxZBattleLog.era": {
