@@ -1,5 +1,5 @@
 {
-  "version": "0.9.8",
+  "version": "0.9.81",
   "gameplay_scope": "ERA Spells standalone with optional ACM school ranks and spell generation filters",
   "automated": {
     "standalone_callback_checks": 45381,
@@ -79,6 +79,31 @@
       ],
       "live_game_test": false,
       "spellbook_damage": "Standalone ERA and HD: spell 95 with 567 damage, spells 0-104 and two bypass cases"
+    },
+    "release_0981": {
+      "profiles": [
+        "ERA",
+        "ERA HD"
+      ],
+      "isolated": true,
+      "live_battle_test": false,
+      "traits": [
+        "WoG",
+        "ResOunD Amethyst"
+      ],
+      "spell_levels": [
+        87,
+        88,
+        93
+      ],
+      "shatter": [
+        "reaction",
+        "death",
+        "no reaction",
+        "native shot route",
+        "Tsunami"
+      ],
+      "tornado_animation": "XIX"
     }
   },
   "pending": [
@@ -191,7 +216,10 @@
   "deep_freeze_visual": {
     "pale_rime": true,
     "frozen_idle_pose": true,
-    "hold_first_hit": true
+    "hold_first_hit": true,
+    "melee": "reaction or death, with fallback",
+    "shot": "native",
+    "tsunami": "in flight"
   },
   "adventure_startup": {
     "tested_core_spell_count": 106,

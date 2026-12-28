@@ -2,14 +2,12 @@
 
 New combat magic for Heroes III ERA: damage spells, control, protective effects and summons. Standalone mod by Toxeos, with English and Russian support and Map Editor integration.
 
-## Latest release — 0.9.8
+## Latest release — 0.9.81
 
-- **Storm is now Tornado.** Each cast places one moving vortex on a single hex. It deals more damage, pushes troops one hex and ends their turn. Nearby archers cannot shoot. At the limit, a new cast replaces your oldest vortex.
-- Tornado has new icons and new animations for forming, spinning, moving and dispersing. Updated Invisibility and the Water Shield status icon. Revised the artwork for Survey, Tsunami, Cataclysm, Flame Spirit and Mobility across the relevant panels.
-- The battle log now reports custom spell casts, damage absorbed by Water Shield and shield destruction. Status panels show the applied spell tier and remaining shield strength.
-- Rampage is now a mind spell. Ice Dragon takes one fewer hit to destroy.
-- Advanced Classes Mod adds Master and Grandmaster bonuses when enabled. Without ACM the standard ERA Spells rules apply.
-- Choose which spells can appear randomly in Mage Guilds, Shrines, scrolls, pyramids and the Conflux Grail in `ToxData/spell_generation.ini`.
+- **Tornado** uses the earlier animation again, from the first gust to the final burst.
+- **Deep Freeze** now shatters as the target reacts to a melee hit. Ranged attacks keep their own animation. Tsunami continues across the battlefield while the ice breaks.
+- **Heavenly Shield, Rampage and Confusion** now check level-based immunity against the actual spell level. Other immunities still apply.
+- **Tsunami, Blizzard and Deep Freeze** now recognize cold immunity both in WoG without Amethyst and with the ResOunD version of Amethyst.
 
 ## Compatibility
 

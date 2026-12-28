@@ -1,5 +1,12 @@
 # ERA Spells — release history
 
+## 0.9.81
+
+- **Tornado** uses the earlier animation again, from the first gust to the final burst.
+- **Deep Freeze** now shatters as the target reacts to a melee hit. Ranged attacks keep their own animation. Tsunami continues across the battlefield while the ice breaks.
+- **Heavenly Shield, Rampage and Confusion** now check level-based immunity against the actual spell level. Other immunities still apply.
+- **Tsunami, Blizzard and Deep Freeze** now recognize cold immunity both in WoG without Amethyst and with the ResOunD version of Amethyst.
+
 ## 0.9.8
 
 - **Storm is now Tornado.** Each cast places one moving vortex on a single hex. It deals more damage, pushes troops one hex and ends their turn. Nearby archers cannot shoot. At the limit, a new cast replaces your oldest vortex.
