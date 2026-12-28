@@ -95,17 +95,13 @@ Use the read-only [spell-restrictions API/SDK](Developers/SpellIntegration/READM
 
 ## Screenshots
 
-![Air Magic](Screens/1.png)
+![Combat spells](Screens/1.png)
 
-![Earth Magic](Screens/2.png)
+![Adventure spells](Screens/2.png)
 
-![Fire Magic](Screens/3.png)
+![Deep Freeze](Screens/3.jpg)
 
-![Water Magic](Screens/4.png)
-
-![Adventure spells](Screens/5.png)
-
-![Blizzard in combat](Screens/6.png)
+![Incineration](Screens/4.jpg)
 
 ## Credits
 

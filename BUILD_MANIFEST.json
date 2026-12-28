@@ -1266,44 +1266,34 @@
       "source": "ERA Spells 0.7.6 Reinforcements integration"
     },
     "README.md": {
-      "bytes": 8550,
-      "sha256": "2c023138a4d49e3f7ac076fcc4e524d1e0b3951e57584c595745e67da7a75abc",
-      "source": "ERA Spells 0.9.81"
+      "bytes": 8487,
+      "sha256": "914cbc763c18aed44bc4ff083160cc4b0b7cc93a98509be94090f36bc9869fc7",
+      "source": "Author screenshots 2026-12-29"
     },
     "README.ru.md": {
-      "bytes": 14694,
-      "sha256": "bfd0d90dcc18585199637a3aa5abb8f401344ff3396768a627ad3c4aa597c44f",
-      "source": "ERA Spells 0.9.81"
+      "bytes": 14632,
+      "sha256": "fbcb608af33a19f9b9ae8c6e288ed2d9ada5667071a768336df1b3900763ed75",
+      "source": "Author screenshots 2026-12-29"
     },
     "Screens/1.png": {
-      "sha256": "e96939b784d17d35dd3b120324a3b0f0652df1476c219a317e84a430ca351196",
-      "bytes": 1469394,
-      "source": "Author Screens and ranked popup corrections2026-10-24"
+      "bytes": 1564325,
+      "sha256": "e1f5b2b633c5aab66393fb8f760348149bfed24f0e4c16c1b240d0df0fae4ff5",
+      "source": "Author screenshots 2026-12-29"
     },
     "Screens/2.png": {
-      "sha256": "9c4af56ccd256b52c80dddf117f51b117012fca0faa5950c6c132cc1ae619fa7",
-      "bytes": 1471101,
-      "source": "Author Screens and ranked popup corrections2026-10-24"
+      "bytes": 1283896,
+      "sha256": "891cc9bbae3ef2a19cc27b8f4c6007c9fc195f69b4bbe772df5f27d5f411bd92",
+      "source": "Author screenshots 2026-12-29"
     },
-    "Screens/3.png": {
-      "sha256": "a992b7af20f7e4e47b30ff57042ae5131a3de832d3036b64e3a803361d1fb0a1",
-      "bytes": 1471208,
-      "source": "Author Screens and ranked popup corrections2026-10-24"
+    "Screens/3.jpg": {
+      "bytes": 44636,
+      "sha256": "bd0a0b97974454164ddc931adbf96487729451b0a7ba758785c11e1ce216a914",
+      "source": "Author screenshots 2026-12-29"
     },
-    "Screens/4.png": {
-      "sha256": "fc33798c6801c4a4d734f217da14a7ad19851d13d1c0366dadfb92f84ab6beb1",
-      "bytes": 1475584,
-      "source": "Author Screens and ranked popup corrections2026-10-24"
-    },
-    "Screens/5.png": {
-      "sha256": "c7b6abdbe3dfff537f56dd571e93358953d6ee2c9eed1186d998518f6c6bee9d",
-      "bytes": 1381435,
-      "source": "Author Screens and ranked popup corrections2026-10-24"
-    },
-    "Screens/6.png": {
-      "sha256": "eaf8f27b25a396b91cba9713b95b194acffbca1640c97e536a20bf4949772f84",
-      "bytes": 436557,
-      "source": "Author Screens and ranked popup corrections2026-10-24"
+    "Screens/4.jpg": {
+      "bytes": 70159,
+      "sha256": "ac37fb20f3c463dbc217db96708a3472841b94b1649d78b7e31db6fcb2a9daa2",
+      "source": "Author screenshots 2026-12-29"
     },
     "ToxData/editor_spells.ru.tsv": {
       "bytes": 851,
@@ -1343,14 +1333,14 @@
       "source": "ERA Spells 0.9.81"
     },
     "readme.txt": {
-      "bytes": 8550,
-      "sha256": "2c023138a4d49e3f7ac076fcc4e524d1e0b3951e57584c595745e67da7a75abc",
-      "source": "ERA Spells 0.9.81"
+      "bytes": 8487,
+      "sha256": "914cbc763c18aed44bc4ff083160cc4b0b7cc93a98509be94090f36bc9869fc7",
+      "source": "Author screenshots 2026-12-29"
     },
     "readmeru.txt": {
-      "bytes": 14694,
-      "sha256": "bfd0d90dcc18585199637a3aa5abb8f401344ff3396768a627ad3c4aa597c44f",
-      "source": "ERA Spells 0.9.81"
+      "bytes": 14632,
+      "sha256": "fbcb608af33a19f9b9ae8c6e288ed2d9ada5667071a768336df1b3900763ed75",
+      "source": "Author screenshots 2026-12-29"
     }
   },
   "spell_ids": [
