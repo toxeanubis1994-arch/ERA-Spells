@@ -18,7 +18,7 @@ New combat magic for Heroes III ERA: damage spells, control, protective effects 
 
 ## Spells
 
-- **Tornado** — level 3 Air spell. Each round the vortex moves one hex. Magic immunity prevents damage. The stack still loses its turn and is pushed if there is room. With no skill, Basic, Advanced or Expert Air Magic, maintain up to 1/1/2/3 vortices respectively. Each expires after 3/4/5/6 rounds or 1/2/2/3 hits.
+- **Tornado** — level 3 Air spell. Each round the vortex moves one hex. Magic immunity prevents damage. The stack still loses its turn and is pushed if there is room. With no skill, Basic, Advanced or Expert Air Magic, maintain up to 1/1/2/3 vortices respectively. Each expires after 3/4/5/6 rounds or 2/3/3/4 hits.
 
 - **Blizzard** — Damages the target and stacks on adjacent hexes, reducing Speed by 2. The slow lasts 2/4/6 rounds according to mastery; Speed cannot fall below 2.
 
@@ -71,7 +71,7 @@ New combat magic for Heroes III ERA: damage spells, control, protective effects 
 
 School damage increases by 10% at Master and 25% at Grandmaster. Fury of the Elements combines the bonuses of each mastered school.
 
-- Tornado supports four active vortices. At Grandmaster each lasts seven rounds or four hits.
+- Tornado supports four active vortices. At Grandmaster each lasts seven rounds or five hits.
 - Earth Bonds places one additional obstacle at random at Master and two at Grandmaster.
 - Heavenly Shield lasts an extra round and absorbs one more hit at Grandmaster.
 - Incineration deals half damage immediately and a further 100% in total over the next three rounds. After its initial hit, Wasp Swarm deals 50% damage per round for two more rounds at Master or three at Grandmaster.

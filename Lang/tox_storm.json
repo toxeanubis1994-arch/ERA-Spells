@@ -3,9 +3,9 @@
     "Name": "Tornado",
     "DamagePrefix": "Deals ",
     "DamageSuffix": " damage.",
-    "Description0": "{Tornado}\n\nPlaces a tornado on the battlefield. Any troop entering it takes damage and is pushed back one hex. Shooters near a tornado cannot shoot.\n\nLasts 3 rounds.\n",
-    "Description1": "{Basic Tornado}\n\nPlaces a tornado on the battlefield. Any troop entering it takes damage and is pushed back one hex. Shooters near a tornado cannot shoot.\n\nLasts 4 rounds.\n",
-    "Description2": "{Advanced Tornado}\n\nPlaces a tornado on the battlefield. Any troop entering it takes damage and is pushed back one hex. Shooters near a tornado cannot shoot.\n\nLasts 5 rounds.\n",
-    "Description3": "{Expert Tornado}\n\nPlaces a tornado on the battlefield. Any troop entering it takes damage and is pushed back one hex. Shooters near a tornado cannot shoot.\n\nLasts 6 rounds.\n"
+    "Description0": "{Tornado}\n\nPlaces a tornado on the battlefield. Any troop entering it takes damage and is pushed back one hex. Shooters near a tornado cannot shoot.\n\nLasts 3 rounds or until it has struck 2 times.\n",
+    "Description1": "{Basic Tornado}\n\nPlaces a tornado on the battlefield. Any troop entering it takes damage and is pushed back one hex. Shooters near a tornado cannot shoot.\n\nLasts 4 rounds or until it has struck 3 times.\n",
+    "Description2": "{Advanced Tornado}\n\nPlaces a tornado on the battlefield. Any troop entering it takes damage and is pushed back one hex. Shooters near a tornado cannot shoot.\n\nLasts 5 rounds or until it has struck 3 times.\n",
+    "Description3": "{Expert Tornado}\n\nPlaces a tornado on the battlefield. Any troop entering it takes damage and is pushed back one hex. Shooters near a tornado cannot shoot.\n\nLasts 6 rounds or until it has struck 4 times.\n"
   }
 }

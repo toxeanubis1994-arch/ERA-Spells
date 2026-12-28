@@ -1227,7 +1227,7 @@
     },
     "EraPlugins/ToxStormSingle.era": {
       "bytes": 93696,
-      "sha256": "e3274e4308b42f9a49b71f1976319cab8670ebd799915fb7cb9e66d588b90e43",
+      "sha256": "5e0dd845e85e9461f4d3f48e24dac5f63b6fcbcdccd2dfc15fa4a992925a0944",
       "source": "ERA Spells 0.9.8"
     },
     "EraPlugins/ToxZBattleLog.era": {
@@ -1241,8 +1241,8 @@
       "source": "ERA Spells 0.9.61"
     },
     "Lang/ru/tox_storm.json": {
-      "bytes": 2025,
-      "sha256": "d597be28652da8fb5c6ee21c12bbac2e63f3c451be0af06ff4e0d6aaee53b9e5",
+      "bytes": 2209,
+      "sha256": "5eb5ef403ac6d8bb3418cb051e681a2d55658cc95bb985603d060845ab3f65a4",
       "source": "ERA Spells 0.9.8"
     },
     "Lang/ru/toxeos_native.json": {
@@ -1251,8 +1251,8 @@
       "source": "ERA Spells 0.9.61"
     },
     "Lang/tox_storm.json": {
-      "bytes": 910,
-      "sha256": "2b54835fbb07030de955e33cd2bee1fd6184acf8193660a67a0db4abe54f7257",
+      "bytes": 1034,
+      "sha256": "dfce7e9b560248b3135f0b9eb466282e3718afb2c2cd7acbf1264afe91464fa6",
       "source": "ERA Spells 0.9.8"
     },
     "Lang/toxeos_native.json": {
@@ -1267,12 +1267,12 @@
     },
     "README.md": {
       "bytes": 8773,
-      "sha256": "3989506c9e2cdc3f83c7beeda40d16865f7e7c7a547964abb3275188ac2ccfaa",
+      "sha256": "94a663d0e2f1da3f95b40f38f3d09bb5b8d53a97610d008a536cdeafdd5989f8",
       "source": "Author credits 2026-12-29"
     },
     "README.ru.md": {
-      "bytes": 15176,
-      "sha256": "0590df601b51882e56d7590d26ae58e72ef57af0104780ea2842e8127909b463",
+      "bytes": 15170,
+      "sha256": "2e585b210e67d94fb0f787d383ba726ac31d92f981c35c341c8e6ebcde4060b3",
       "source": "Author credits 2026-12-29"
     },
     "Screens/1.png": {
@@ -1334,12 +1334,12 @@
     },
     "readme.txt": {
       "bytes": 8773,
-      "sha256": "3989506c9e2cdc3f83c7beeda40d16865f7e7c7a547964abb3275188ac2ccfaa",
+      "sha256": "94a663d0e2f1da3f95b40f38f3d09bb5b8d53a97610d008a536cdeafdd5989f8",
       "source": "Author credits 2026-12-29"
     },
     "readmeru.txt": {
-      "bytes": 15176,
-      "sha256": "0590df601b51882e56d7590d26ae58e72ef57af0104780ea2842e8127909b463",
+      "bytes": 15170,
+      "sha256": "2e585b210e67d94fb0f787d383ba726ac31d92f981c35c341c8e6ebcde4060b3",
       "source": "Author credits 2026-12-29"
     }
   },
