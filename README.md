@@ -109,9 +109,11 @@ Mod author: **Toxeos**.
 
 Graphics assistance: **Dalion** and **Toriko**.
 
-Reinforcements Spell: **daemon_n** (implementation), **ShimmY** and **Master of puppets** (idea), **MoonHeart** (Chinese localization of the original mod).
+Reinforcements spell: I adapted the implementation by **daemon_n** and the idea by **ShimmY** and **Master of puppets**. Chinese localization of the original mod: **MoonHeart**.
 
-You are welcome to modify the mod and share your own versions.
+A friend shared some of the spell icon graphics with me. At the time, I did not know who had created them. Special thanks to VCMI spell developers **Warmonger** and **Andruids** for their work on these graphics.
+
+The mod is intended for everyone to use. If anything does not suit you, you are free to modify it as you see fit.
 
 [Release history](https://github.com/toxeanubis1994-arch/ERA-Spells/blob/main/CHANGELOG.md) · [Latest release](https://github.com/toxeanubis1994-arch/ERA-Spells/releases/latest)
 

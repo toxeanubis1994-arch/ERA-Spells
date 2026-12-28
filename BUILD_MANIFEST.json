@@ -1266,14 +1266,14 @@
       "source": "ERA Spells 0.7.6 Reinforcements integration"
     },
     "README.md": {
-      "bytes": 8487,
-      "sha256": "914cbc763c18aed44bc4ff083160cc4b0b7cc93a98509be94090f36bc9869fc7",
-      "source": "Author screenshots 2026-12-29"
+      "bytes": 8773,
+      "sha256": "3989506c9e2cdc3f83c7beeda40d16865f7e7c7a547964abb3275188ac2ccfaa",
+      "source": "Author credits 2026-12-29"
     },
     "README.ru.md": {
-      "bytes": 14632,
-      "sha256": "fbcb608af33a19f9b9ae8c6e288ed2d9ada5667071a768336df1b3900763ed75",
-      "source": "Author screenshots 2026-12-29"
+      "bytes": 15176,
+      "sha256": "0590df601b51882e56d7590d26ae58e72ef57af0104780ea2842e8127909b463",
+      "source": "Author credits 2026-12-29"
     },
     "Screens/1.png": {
       "bytes": 1564325,
@@ -1333,14 +1333,14 @@
       "source": "ERA Spells 0.9.81"
     },
     "readme.txt": {
-      "bytes": 8487,
-      "sha256": "914cbc763c18aed44bc4ff083160cc4b0b7cc93a98509be94090f36bc9869fc7",
-      "source": "Author screenshots 2026-12-29"
+      "bytes": 8773,
+      "sha256": "3989506c9e2cdc3f83c7beeda40d16865f7e7c7a547964abb3275188ac2ccfaa",
+      "source": "Author credits 2026-12-29"
     },
     "readmeru.txt": {
-      "bytes": 14632,
-      "sha256": "fbcb608af33a19f9b9ae8c6e288ed2d9ada5667071a768336df1b3900763ed75",
-      "source": "Author screenshots 2026-12-29"
+      "bytes": 15176,
+      "sha256": "0590df601b51882e56d7590d26ae58e72ef57af0104780ea2842e8127909b463",
+      "source": "Author credits 2026-12-29"
     }
   },
   "spell_ids": [
